@@ -7,14 +7,16 @@
     "primaryLabel": "Primary",
     "home": "Spartan Game Studios — home",
     "skipToContent": "Skip to content",
-    "merch": "Merch"
+    "merch": "Merch",
+    "software": "Software"
   },
   "common": {
     "language": "Language",
     "backToGames": "All games",
     "backToDevlog": "All posts",
     "getInTouch": "Get in touch",
-    "pressKit": "Press kit"
+    "pressKit": "Press kit",
+    "backToSoftware": "All software"
   },
   "status": {
     "released": "Out now",
@@ -78,7 +80,9 @@
     "price": "Price",
     "priceUnset": "Buy once, own forever — price set closer to launch",
     "developer": "Developer",
-    "wikiLink": "{{title}} wiki"
+    "wikiLink": "{{title}} wiki",
+    "category": "Category",
+    "docsLink": "{{title}} documentation"
   },
   "devlog": {
     "eyebrow": "From the workshop",
@@ -131,7 +135,8 @@
     "gamesDescription": "Every game from {{studio}}, with the full list of storefronts for each.",
     "devlogDescription": "Development writing from {{studio}} — what we're building and why.",
     "pressDescription": "Press kit for {{studio}} — fact sheet, logos, and contact for press and creators.",
-    "merchDescription": "Official {{studio}} merch — shirts, prints, and more, made to order."
+    "merchDescription": "Official {{studio}} merch — shirts, prints, and more, made to order.",
+    "softwareDescription": "Tools and apps from {{studio}}."
   },
   "auth": {
     "signIn": "Sign in",
@@ -353,5 +358,10 @@
       "shipped": "Shipped",
       "canceled": "Canceled"
     }
+  },
+  "software": {
+    "eyebrow": "Tools",
+    "title": "Software",
+    "lede": "The tools we build for our own games, made for other small studios too."
   }
 }

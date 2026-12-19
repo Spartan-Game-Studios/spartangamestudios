@@ -1,0 +1,5 @@
+/* auto-fill, not the shared grid's auto-fit: with only one or two entries the
+   cards keep a card's width instead of stretching across the page. */
+.grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+}

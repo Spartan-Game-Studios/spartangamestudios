@@ -1,10 +1,12 @@
 import { games } from './games';
+import { software } from './software';
 import { devlog } from './devlog';
 import { merch } from './merch';
 import type { DevlogPost, Game, GameStatus, MerchImage, MerchProduct, Storefront } from './types';
 
 export * from './types';
 export { games } from './games';
+export { software } from './software';
 export { devlog } from './devlog';
 export { merch } from './merch';
 export { studio, ownershipPledge } from './studio';
@@ -29,13 +31,27 @@ export function storeKey(store: Storefront): `stores.${Storefront}` {
   return `stores.${store}`;
 }
 
-/** Everything shown in indexes: public only, most-shipped first. */
-export function listedGames(): Game[] {
-  return games
+function listed(items: Game[]): Game[] {
+  return items
     .filter((game) => game.visibility === 'public')
     .sort(
       (a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status] || a.title.localeCompare(b.title),
     );
+}
+
+/** Everything shown in indexes: public only, most-shipped first. */
+export function listedGames(): Game[] {
+  return listed(games);
+}
+
+/** Public software, ordered the same way as games. */
+export function listedSoftware(): Game[] {
+  return listed(software);
+}
+
+/** Resolves unlisted software too. */
+export function getSoftware(slug: string): Game | undefined {
+  return software.find((item) => item.slug === slug);
 }
 
 /** Resolves unlisted games too — a direct link is meant to work. */

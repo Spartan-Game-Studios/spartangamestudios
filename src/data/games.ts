@@ -163,4 +163,27 @@ export const games: Game[] = [
     ],
     price: '$7.99 at launch',
   },
+  {
+    slug: 'death-gods-morrigan',
+    title: 'Death Gods: Morrigan',
+    tagline:
+      'You are the Morrígan’s crow. She tells you who must die. You are also, unfortunately, a crow.',
+    pitch:
+      'Fly for the Morrígan across the battlefields of Irish myth. In her war-glamour you fight through each battle in flowing combos, find the champions her prophecy has marked, and be there when they fall. The catch is your beak: it holds one thing at a time, so every trip home is a choice between the token she asked for and whatever shiny caught your eye on the way.',
+    genre: 'Story-led 3D combo action',
+    status: 'in-development',
+    visibility: 'public',
+    platforms: ['PC'],
+    stores: [],
+    keyArt: {
+      src: '/games/death-gods-morrigan/key-art.jpg',
+      alt: 'The Morrígan, pale with red-marked cheeks and a cloak of black feathers, stands before a huge red sun over an inked battlefield, a crow at her shoulder.',
+    },
+    features: [
+      'One beak, one object: every return is her token or your treasure',
+      'Every choice offers a crow-brained option; take it and the run turns comic, or keep it solemn',
+      'Battles from Irish myth, from Mag Tuired to the Táin',
+      'A world inked in black, white and blood red',
+    ],
+  },
 ];

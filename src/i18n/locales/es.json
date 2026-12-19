@@ -7,14 +7,16 @@
     "primaryLabel": "Principal",
     "home": "Spartan Game Studios — inicio",
     "skipToContent": "Saltar al contenido",
-    "merch": "Tienda"
+    "merch": "Tienda",
+    "software": "Software"
   },
   "common": {
     "language": "Idioma",
     "backToGames": "Todos los juegos",
     "backToDevlog": "Todas las entradas",
     "getInTouch": "Contacta con nosotros",
-    "pressKit": "Kit de prensa"
+    "pressKit": "Kit de prensa",
+    "backToSoftware": "Todo el software"
   },
   "status": {
     "released": "Ya disponible",
@@ -78,7 +80,9 @@
     "price": "Precio",
     "priceUnset": "Cómpralo una vez y es tuyo para siempre; fijaremos el precio más cerca del lanzamiento",
     "developer": "Desarrollador",
-    "wikiLink": "Wiki de {{title}}"
+    "wikiLink": "Wiki de {{title}}",
+    "category": "Categoría",
+    "docsLink": "Documentación de {{title}}"
   },
   "devlog": {
     "eyebrow": "Desde el taller",
@@ -131,7 +135,8 @@
     "gamesDescription": "Todos los juegos de {{studio}}, con la lista completa de tiendas de cada uno.",
     "devlogDescription": "Diario de desarrollo de {{studio}}: qué estamos construyendo y por qué.",
     "pressDescription": "Kit de prensa de {{studio}}: ficha técnica, logotipos y contacto para prensa y creadores.",
-    "merchDescription": "Merch oficial de {{studio}}: camisetas, láminas y más, hechos por encargo."
+    "merchDescription": "Merch oficial de {{studio}}: camisetas, láminas y más, hechos por encargo.",
+    "softwareDescription": "Herramientas y aplicaciones de {{studio}}."
   },
   "studio": {
     "tagline": "Juegos que son tuyos.",
@@ -433,5 +438,10 @@
       "shipped": "Enviado",
       "canceled": "Cancelado"
     }
+  },
+  "software": {
+    "eyebrow": "Herramientas",
+    "title": "Software",
+    "lede": "Las herramientas que creamos para nuestros propios juegos, pensadas también para otros estudios pequeños."
   }
 }
