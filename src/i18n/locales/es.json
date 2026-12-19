@@ -84,7 +84,8 @@
     "eyebrow": "Desde el taller",
     "title": "Diario de desarrollo",
     "lede": "Lo que escribimos sobre el desarrollo vive aquí primero. El archivo es nuestro; las redes son donde se distribuye, no donde se guarda.",
-    "empty": "Todavía no hay nada publicado. La primera entrada llega pronto."
+    "empty": "Todavía no hay nada publicado. La primera entrada llega pronto.",
+    "contents": "Contenido"
   },
   "press": {
     "eyebrow": "Prensa y creadores",

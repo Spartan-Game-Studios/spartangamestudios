@@ -84,7 +84,8 @@
     "eyebrow": "De l’atelier",
     "title": "Journal de développement",
     "lede": "Nos textes sur le développement vivent ici d’abord. L’archive nous appartient — les réseaux sont un canal de diffusion, pas l’endroit où elle est conservée.",
-    "empty": "Rien de publié pour l’instant. Le premier article arrive bientôt."
+    "empty": "Rien de publié pour l’instant. Le premier article arrive bientôt.",
+    "contents": "Sommaire"
   },
   "press": {
     "eyebrow": "Presse et créateurs",

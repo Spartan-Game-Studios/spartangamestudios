@@ -95,6 +95,11 @@ Rules for `body`:
 
 - **Plain text only.** No Markdown, HTML, lists or links; the page renders each
   string as a `<p>` verbatim. Write lists as sentences.
+- **Section headings.** An entry that starts with `## ` (e.g. `'## Why we built
+it'`) renders as a section heading. With two or more headings the post gets a
+  table of contents: a sticky sidebar on wide screens, a "Contents" dropdown on
+  phones. Use them for posts longer than about eight paragraphs; keep headings
+  short, in sentence case. Translations must keep the `## ` entries in place.
 - Use typographic apostrophes and quotes (’ “ ”), as the existing posts do.
 - Append the new post to the end of `authored`; the index sorts by date.
 

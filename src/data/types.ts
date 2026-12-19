@@ -94,7 +94,7 @@ export interface DevlogPost {
   /** Slug of the game this post is about, if any. */
   game?: string;
   tags: string[];
-  /** Markdown-free plain paragraphs; the MVP renders these verbatim. */
+  /** Plain paragraphs, rendered verbatim. An entry starting with "## " is a section heading; two or more give the post a table of contents. */
   body: string[];
   visibility: Visibility;
 }
