@@ -22,21 +22,27 @@
   margin-bottom: var(--space-6);
 }
 
-/* Wide screens: text plus a sticky contents sidebar. */
-@media (min-width: 64rem) {
+/* Wide screens: the text stays centred in the window, and the contents
+   sidebar sits in the right-hand margin. Three columns with equal outer
+   tracks keep the middle one centred; below 80rem the margins are too narrow
+   for the sidebar, so the contents stay inline above the text. */
+@media (min-width: 80rem) {
   .layout {
     display: grid;
-    grid-template-columns: minmax(0, var(--post-text-width)) 15rem;
-    justify-content: center;
-    gap: var(--space-8);
+    grid-template-columns: minmax(0, 1fr) minmax(0, var(--post-text-width)) minmax(0, 1fr);
+    column-gap: var(--space-6);
   }
 
   .layout .main {
+    grid-column: 2;
     margin-inline: 0;
   }
 
   .sidebar {
     display: block;
+    grid-column: 3;
+    grid-row: 1;
+    max-width: 15rem;
     padding-top: var(--space-8);
   }
 
