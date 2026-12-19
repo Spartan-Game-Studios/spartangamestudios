@@ -82,7 +82,11 @@
     "developer": "Developer",
     "wikiLink": "{{title}} wiki",
     "category": "Category",
-    "docsLink": "{{title}} documentation"
+    "docsLink": "{{title}} documentation",
+    "playInBrowser": "Play in your browser",
+    "playerTitle": "Play {{title}} in your browser",
+    "fullscreen": "Fullscreen",
+    "playerNote": "Runs in your browser, hosted by itch.io. Best on a computer with a keyboard or controller."
   },
   "devlog": {
     "eyebrow": "From the workshop",

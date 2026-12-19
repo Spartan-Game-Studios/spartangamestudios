@@ -9,6 +9,7 @@ import { useGameCopy } from '@/i18n/content';
 import { useResolvedGame } from '@/lib/useResolvedGame';
 import { useDocumentMeta } from '@/lib/useDocumentMeta';
 import { NotFound } from '@/pages/NotFound/NotFound';
+import { WebPlayer } from './WebPlayer';
 import styles from './GameDetail.module.css';
 
 /** Games and software share this page; the section sets the lookup and labels. */
@@ -100,7 +101,11 @@ function GameDetailView({ slug, section }: { slug: string; section: Section }) {
         </Container>
       </header>
 
-      {game.keyArt ? (
+      {game.webPlayer ? (
+        <Container>
+          <WebPlayer player={game.webPlayer} title={copy.title} poster={game.keyArt} />
+        </Container>
+      ) : game.keyArt ? (
         <Container>
           <figure className={styles.keyArt}>
             <img src={game.keyArt.src} alt={game.keyArt.alt} width={1280} height={720} />

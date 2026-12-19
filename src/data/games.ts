@@ -74,6 +74,12 @@ export const games: Game[] = [
         label: 'Buy on Steam',
       },
     ],
+    // itch's embed for the HTML5 upload (the same build as "Run game" there).
+    webPlayer: {
+      url: 'https://itch.io/embed-upload/19470984?color=000000',
+      width: 1280,
+      height: 720,
+    },
     keyArt: {
       src: '/games/boothill/key-art.jpg',
       alt: 'A lone cowboy boot atop a boot-hill graveyard at sundown, beneath the Boothill logo',
