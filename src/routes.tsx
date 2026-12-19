@@ -2,7 +2,8 @@ import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from '@/components/Layout/Layout';
 import { Home } from '@/pages/Home/Home';
 import { Games } from '@/pages/Games/Games';
-import { GameDetail } from '@/pages/GameDetail/GameDetail';
+import { GameDetail, SoftwareDetail } from '@/pages/GameDetail/GameDetail';
+import { Software } from '@/pages/Software/Software';
 import { Merch } from '@/pages/Merch/Merch';
 import { MerchDetail } from '@/pages/Merch/MerchDetail';
 import { Cart } from '@/pages/Cart/Cart';
@@ -44,6 +45,8 @@ export const routes = [
       { index: true, element: <Home /> },
       { path: 'games', element: <Games /> },
       { path: 'games/:slug', element: <GameDetail /> },
+      { path: 'software', element: <Software /> },
+      { path: 'software/:slug', element: <SoftwareDetail /> },
       ...shopRoutes,
       { path: 'devlog', element: <Devlog /> },
       { path: 'devlog/:slug', element: <DevlogPost /> },

@@ -7,14 +7,16 @@
     "primaryLabel": "Hauptnavigation",
     "home": "Spartan Game Studios — Startseite",
     "skipToContent": "Zum Inhalt springen",
-    "merch": "Shop"
+    "merch": "Shop",
+    "software": "Software"
   },
   "common": {
     "language": "Sprache",
     "backToGames": "Alle Spiele",
     "backToDevlog": "Alle Beiträge",
     "getInTouch": "Kontakt aufnehmen",
-    "pressKit": "Presse-Kit"
+    "pressKit": "Presse-Kit",
+    "backToSoftware": "Alle Software"
   },
   "status": {
     "released": "Jetzt erhältlich",
@@ -78,7 +80,9 @@
     "price": "Preis",
     "priceUnset": "Einmal kaufen, für immer besitzen — der Preis wird näher am Release festgelegt",
     "developer": "Entwickler",
-    "wikiLink": "{{title}}-Wiki"
+    "wikiLink": "{{title}}-Wiki",
+    "category": "Kategorie",
+    "docsLink": "{{title}}-Dokumentation"
   },
   "devlog": {
     "eyebrow": "Aus der Werkstatt",
@@ -131,7 +135,8 @@
     "gamesDescription": "Alle Spiele von {{studio}}, jeweils mit der vollständigen Liste der Shops.",
     "devlogDescription": "Entwicklungstagebuch von {{studio}} — woran wir bauen und warum.",
     "pressDescription": "Presse-Kit von {{studio}} — Datenblatt, Logos und Kontakt für Presse und Creator.",
-    "merchDescription": "Offizieller {{studio}}-Merch – Shirts, Prints und mehr, auf Bestellung gefertigt."
+    "merchDescription": "Offizieller {{studio}}-Merch – Shirts, Prints und mehr, auf Bestellung gefertigt.",
+    "softwareDescription": "Werkzeuge und Apps von {{studio}}."
   },
   "studio": {
     "tagline": "Spiele, die dir gehören.",
@@ -433,5 +438,10 @@
       "shipped": "Versandt",
       "canceled": "Storniert"
     }
+  },
+  "software": {
+    "eyebrow": "Werkzeuge",
+    "title": "Software",
+    "lede": "Die Werkzeuge, die wir für unsere eigenen Spiele bauen – auch für andere kleine Studios gemacht."
   }
 }

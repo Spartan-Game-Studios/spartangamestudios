@@ -4,36 +4,52 @@ import { Container } from '@/components/Container/Container';
 import { StatusBadge } from '@/components/StatusBadge/StatusBadge';
 import { StoreLinks } from '@/components/StoreLinks/StoreLinks';
 import { Carousel } from '@/components/Carousel/Carousel';
-import { getGame, statusKey, studio } from '@/data';
+import { getGame, getSoftware, statusKey, studio } from '@/data';
 import { useGameCopy } from '@/i18n/content';
 import { useResolvedGame } from '@/lib/useResolvedGame';
 import { useDocumentMeta } from '@/lib/useDocumentMeta';
 import { NotFound } from '@/pages/NotFound/NotFound';
 import styles from './GameDetail.module.css';
 
+/** Games and software share this page; the section sets the lookup and labels. */
+type Section = 'games' | 'software';
+
+const lookup: Record<Section, (slug: string) => ReturnType<typeof getGame>> = {
+  games: getGame,
+  software: getSoftware,
+};
+
 export function GameDetail() {
+  return <CatalogueDetail section="games" />;
+}
+
+export function SoftwareDetail() {
+  return <CatalogueDetail section="software" />;
+}
+
+function CatalogueDetail({ section }: { section: Section }) {
   const { slug } = useParams<{ slug: string }>();
-  const game = slug ? getGame(slug) : undefined;
+  const game = slug ? lookup[section](slug) : undefined;
 
   if (!game) {
     return <NotFound />;
   }
 
-  return <GameDetailView key={game.slug} slug={game.slug} />;
+  return <GameDetailView key={game.slug} slug={game.slug} section={section} />;
 }
 
 /**
  * Split out so the meta hook only ever runs for a game that exists — hooks
  * cannot live behind the not-found early return.
  */
-function GameDetailView({ slug }: { slug: string }) {
+function GameDetailView({ slug, section }: { slug: string; section: Section }) {
   const { t } = useTranslation();
   // Resolve applies the launch flip (status/price/store labels) once releaseAt passes.
-  const game = useResolvedGame(getGame(slug)!);
+  const game = useResolvedGame(lookup[section](slug)!);
   const copy = useGameCopy(game);
   // Games with a VitePress wiki under /wiki/<slug>/ (a separate static site the
   // SPA can't introspect). Keep in sync when a game wiki is added.
-  const hasWiki = ['boothill', 'inkbreak', 'nightside'].includes(game.slug);
+  const hasWiki = section === 'games' && ['boothill', 'inkbreak', 'nightside'].includes(game.slug);
   // Steam's official store widget, keyed on the app id parsed from the Steam
   // store link. This is a third-party iframe that loads on view — the privacy
   // policy's "no third-party tracking" carve-out covers it. See Privacy.tsx.
@@ -42,7 +58,7 @@ function GameDetailView({ slug }: { slug: string }) {
   useDocumentMeta({
     title: copy.title,
     description: copy.tagline,
-    path: `/games/${game.slug}`,
+    path: `/${section}/${game.slug}`,
     ...(game.keyArt ? { image: game.keyArt.src } : {}),
   });
 
@@ -50,8 +66,8 @@ function GameDetailView({ slug }: { slug: string }) {
     <article>
       <header className={styles.hero}>
         <Container>
-          <Link to="/games" className={styles.back}>
-            &larr; {t('common.backToGames')}
+          <Link to={`/${section}`} className={styles.back}>
+            &larr; {t(section === 'games' ? 'common.backToGames' : 'common.backToSoftware')}
           </Link>
 
           {game.visibility === 'unlisted' ? (
@@ -73,6 +89,12 @@ function GameDetailView({ slug }: { slug: string }) {
           {hasWiki ? (
             <a href={`/wiki/${game.slug}/`} className={styles.wikiLink}>
               {t('gameDetail.wikiLink', { title: copy.title })}
+            </a>
+          ) : null}
+
+          {game.docsUrl ? (
+            <a href={game.docsUrl} className={styles.wikiLink}>
+              {t('gameDetail.docsLink', { title: copy.title })}
             </a>
           ) : null}
         </Container>
@@ -130,7 +152,9 @@ function GameDetailView({ slug }: { slug: string }) {
                   <dd className={styles.factValue}>{t(statusKey(game.status))}</dd>
                 </div>
                 <div>
-                  <dt className={styles.factLabel}>{t('gameDetail.genre')}</dt>
+                  <dt className={styles.factLabel}>
+                    {t(section === 'games' ? 'gameDetail.genre' : 'gameDetail.category')}
+                  </dt>
                   <dd className={styles.factValue}>{copy.genre}</dd>
                 </div>
                 <div>

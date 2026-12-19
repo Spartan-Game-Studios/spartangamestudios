@@ -4,7 +4,7 @@ import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { routes } from './routes';
 import { AuthProvider } from '@/auth/AuthContext';
 import { CartProvider } from '@/cart/CartContext';
-import { games } from '@/data';
+import { games, software } from '@/data';
 import i18n from '@/i18n';
 import { LOCALE_CODES } from '@/i18n/locales';
 import { SHOP_ENABLED } from '@/config';
@@ -63,6 +63,19 @@ describe('routing', () => {
       const { unmount } = renderAt(`/games/${game.slug}`);
       expect(
         await screen.findByRole('heading', { level: 1, name: game.title }),
+      ).toBeInTheDocument();
+      unmount();
+    }
+  });
+
+  it('renders the software index and a page for every software entry', async () => {
+    const index = renderAt('/software');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Software' })).toBeInTheDocument();
+    index.unmount();
+    for (const item of software) {
+      const { unmount } = renderAt(`/software/${item.slug}`);
+      expect(
+        await screen.findByRole('heading', { level: 1, name: item.title }),
       ).toBeInTheDocument();
       unmount();
     }

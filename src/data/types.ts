@@ -64,6 +64,8 @@ export interface Game {
   stores: StoreLink[];
   keyArt?: GameMedia;
   screenshots?: GameMedia[];
+  /** A separate documentation site (used by software), linked from the detail page. */
+  docsUrl?: string;
   /** YouTube/Vimeo watch URL. Embedded only on the game page. */
   trailerUrl?: string;
   features?: string[];
