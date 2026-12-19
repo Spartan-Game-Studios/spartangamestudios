@@ -4,6 +4,7 @@ import { useGameCopy } from '@/i18n/content';
 import { useResolvedGame } from '@/lib/useResolvedGame';
 import { StatusBadge } from '@/components/StatusBadge/StatusBadge';
 import styles from './GameCard.module.css';
+import { useTilt } from './useTilt';
 
 interface GameCardProps {
   game: Game;
@@ -15,9 +16,16 @@ export function GameCard({ game: gameProp, basePath = '/games' }: GameCardProps)
   // Applies the launch flip (e.g. "out now") once its releaseAt passes.
   const game = useResolvedGame(gameProp);
   const copy = useGameCopy(game);
+  const tilt = useTilt<HTMLElement>();
 
   return (
-    <article className={styles.card}>
+    <article
+      ref={tilt.ref}
+      className={styles.card}
+      onPointerMove={tilt.onPointerMove}
+      onPointerLeave={tilt.onPointerLeave}
+    >
+      <span className={styles.sheen} aria-hidden="true" />
       {game.keyArt ? (
         <img className={styles.art} src={game.keyArt.src} alt={game.keyArt.alt} loading="lazy" />
       ) : (
