@@ -82,7 +82,11 @@
     "developer": "Desarrollador",
     "wikiLink": "Wiki de {{title}}",
     "category": "Categoría",
-    "docsLink": "Documentación de {{title}}"
+    "docsLink": "Documentación de {{title}}",
+    "playInBrowser": "Juega en el navegador",
+    "playerTitle": "Juega a {{title}} en el navegador",
+    "fullscreen": "Pantalla completa",
+    "playerNote": "Se ejecuta en tu navegador, alojado en itch.io. Mejor en un ordenador con teclado o mando."
   },
   "devlog": {
     "eyebrow": "Desde el taller",

@@ -47,6 +47,13 @@ export interface GameMedia {
   alt: string;
 }
 
+export interface WebPlayer {
+  url: string;
+  /** The build's native size; sets the player's aspect ratio. */
+  width: number;
+  height: number;
+}
+
 export interface Game {
   slug: string;
   title: string;
@@ -66,6 +73,12 @@ export interface Game {
   screenshots?: GameMedia[];
   /** A separate documentation site (used by software), linked from the detail page. */
   docsUrl?: string;
+  /**
+   * A playable web build (e.g. itch.io's "embed-upload" URL for an HTML5
+   * upload). Shown on the game page behind a click-to-play poster, so the game
+   * only downloads when a visitor asks for it.
+   */
+  webPlayer?: WebPlayer;
   /** YouTube/Vimeo watch URL. Embedded only on the game page. */
   trailerUrl?: string;
   features?: string[];
