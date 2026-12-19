@@ -1,0 +1,69 @@
+.inline,
+.sidebar {
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+}
+
+.label {
+  font-size: var(--fs-2xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-3);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: var(--border-hairline);
+}
+
+.list li + li {
+  margin-top: var(--space-1);
+}
+
+.link {
+  display: block;
+  padding: var(--space-1) 0 var(--space-1) var(--space-4);
+  margin-left: -1px;
+  border-left: 2px solid transparent;
+  line-height: var(--lh-normal);
+  color: var(--color-text-faint);
+  transition:
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+.link[aria-current='location'] {
+  color: var(--color-accent);
+  border-left-color: var(--color-accent);
+}
+
+/* Above the text on small screens: a collapsible "Contents" block. */
+.inline {
+  border: var(--border-hairline);
+  padding: var(--space-3) var(--space-4);
+}
+
+.inline summary {
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.inline details[open] > summary {
+  margin-bottom: var(--space-3);
+}
+
+/* Beside the text on wide screens: sticky, tracking the section being read. */
+.sidebar {
+  position: sticky;
+  top: calc(4.5rem + var(--space-6));
+  max-height: calc(100vh - 4.5rem - var(--space-8));
+  overflow-y: auto;
+}
