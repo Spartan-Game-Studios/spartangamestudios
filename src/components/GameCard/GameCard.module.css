@@ -61,17 +61,17 @@
   background:
     radial-gradient(
       circle at var(--px) var(--py),
-      rgb(255 244 214 / 16%) 0%,
-      rgb(255 244 214 / 5%) 30%,
+      rgb(255 244 214 / 11.2%) 0%,
+      rgb(255 244 214 / 3.5%) 30%,
       transparent 60%
     ),
     linear-gradient(
       115deg,
-      transparent 30%,
-      rgb(240 216 144 / 8%) 42%,
+      transparent 42%,
+      rgb(240 216 144 / 8%) 47%,
       rgb(255 250 235 / 22%) 50%,
-      rgb(240 216 144 / 8%) 58%,
-      transparent 70%
+      rgb(240 216 144 / 8%) 53%,
+      transparent 58%
     );
   background-size:
     100% 100%,
