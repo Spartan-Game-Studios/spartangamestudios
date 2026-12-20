@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Container } from '@/components/Container/Container';
 import { LanguagePicker } from '@/components/LanguagePicker/LanguagePicker';
 import { useAuth } from '@/auth/useAuth';
-import { listedGames, studio } from '@/data';
+import { listedGames, listedSoftware, studio } from '@/data';
 import { useStudioCopy } from '@/i18n/content';
 import { SHOP_ENABLED } from '@/config';
 import styles from './SiteFooter.module.css';
@@ -32,6 +32,17 @@ export function SiteFooter() {
               {listedGames().map((game) => (
                 <li key={game.slug}>
                   <Link to={`/games/${game.slug}`}>{game.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className={styles.heading}>{t('footer.software')}</h2>
+            <ul className={styles.list}>
+              {listedSoftware().map((item) => (
+                <li key={item.slug}>
+                  <Link to={`/software/${item.slug}`}>{item.title}</Link>
                 </li>
               ))}
             </ul>

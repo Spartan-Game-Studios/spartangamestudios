@@ -1,6 +1,14 @@
-import { copyFileSync, existsSync } from 'node:fs';
-import { resolve } from 'node:path';
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs';
+import { dirname, resolve } from 'node:path';
 import type { Plugin, ResolvedConfig } from 'vite';
+import { pageHtml, publicPages } from './pages';
 
 /**
  * Emits `404.html` as a byte-for-byte copy of `index.html`.
@@ -13,6 +21,12 @@ import type { Plugin, ResolvedConfig } from 'vite';
  * The cost is that a genuinely missing path is served with HTTP 404 while
  * rendering our own not-found page — which is exactly the correct status, and
  * better than the soft-404 that a rewrite rule produces.
+ *
+ * Every public page (see `publicPages`) also gets its own file, `games.html`
+ * for `/games` and so on, which Pages serves at the extensionless path with
+ * HTTP 200 and that page's own title, description and preview image in the
+ * head. Where the path is also a folder of assets (`/games/` holds key art),
+ * `games/index.html` is written too, in case Pages prefers the folder.
  *
  * Built here rather than in the deploy workflow so `pnpm preview` behaves the
  * same as production.
@@ -34,6 +48,22 @@ export function spaFallback(): Plugin {
         return;
       }
       copyFileSync(index, resolve(outDir, '404.html'));
+
+      const shell = readFileSync(index, 'utf8');
+      for (const page of publicPages()) {
+        const html = pageHtml(shell, page);
+        if (page.path === '/') {
+          writeFileSync(index, html);
+          continue;
+        }
+        const file = resolve(outDir, `.${page.path}.html`);
+        mkdirSync(dirname(file), { recursive: true });
+        writeFileSync(file, html);
+        const folder = resolve(outDir, `.${page.path}`);
+        if (existsSync(folder) && statSync(folder).isDirectory()) {
+          writeFileSync(resolve(folder, 'index.html'), html);
+        }
+      }
     },
   };
 }

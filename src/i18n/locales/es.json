@@ -42,6 +42,7 @@
   },
   "footer": {
     "games": "Juegos",
+    "software": "Software",
     "studio": "Estudio",
     "about": "Sobre el estudio",
     "devlog": "Diario",
@@ -57,7 +58,7 @@
     "aboutTheStudio": "Sobre el estudio",
     "catalogueEyebrow": "El catálogo",
     "catalogueTitle": "Lo que estamos construyendo",
-    "catalogueLede": "Todavía no hay nada a la venta. Cada juego mostrará aquí su fila completa de tiendas el día que la tenga: esta página es el sitio canónico para encontrarlas.",
+    "catalogueLede": "Cada juego muestra aquí su fila completa de tiendas el día que la tiene: esta página es el sitio canónico para encontrarlas.",
     "pledgeEyebrow": "Nuestra promesa",
     "devlogEyebrow": "Desde el taller",
     "devlogTitle": "Diario de desarrollo"

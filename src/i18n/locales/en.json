@@ -42,6 +42,7 @@
   },
   "footer": {
     "games": "Games",
+    "software": "Software",
     "studio": "Studio",
     "about": "About",
     "devlog": "Devlog",
@@ -57,7 +58,7 @@
     "aboutTheStudio": "About the studio",
     "catalogueEyebrow": "The catalogue",
     "catalogueTitle": "What we’re building",
-    "catalogueLede": "Nothing is on sale yet. Every game below lists its full row of storefronts the day it has one — this page is the canonical place to find them.",
+    "catalogueLede": "Every game below lists its full row of storefronts the day it has one — this page is the canonical place to find them.",
     "pledgeEyebrow": "Our promise",
     "devlogEyebrow": "From the workshop",
     "devlogTitle": "Devlog"
