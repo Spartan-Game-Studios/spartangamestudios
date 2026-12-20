@@ -304,7 +304,7 @@ writeFileSync(
   join(WIKI, 'boothill/operators.md'),
   BANNER +
     `# Operators\n\n` +
-    `Boothill is played as an **operator** — a character with their own weapon feel and stat multipliers. ` +
+    `Boothill Survivors is played as an **operator** — a character with their own weapon feel and stat multipliers. ` +
     `Each tracks its own best run; those per-operator bests are what the leaderboard ranks.\n\n` +
     `There are **${operators.length}** operators.\n\n` +
     table(

@@ -2,7 +2,7 @@
      Do not edit by hand — changes are overwritten on the next run. -->
 # Operators
 
-Boothill is played as an **operator** — a character with their own weapon feel and stat multipliers. Each tracks its own best run; those per-operator bests are what the leaderboard ranks.
+Boothill Survivors is played as an **operator** — a character with their own weapon feel and stat multipliers. Each tracks its own best run; those per-operator bests are what the leaderboard ranks.
 
 There are **17** operators.
 

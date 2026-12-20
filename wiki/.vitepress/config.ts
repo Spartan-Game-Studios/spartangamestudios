@@ -15,7 +15,7 @@ export default defineConfig({
   themeConfig: {
     siteTitle: 'SGS Wiki',
     nav: [
-      { text: 'Boothill', link: '/boothill/' },
+      { text: 'Boothill Survivors', link: '/boothill/' },
       { text: 'Inkbreak', link: '/inkbreak/' },
       { text: 'Nightside', link: '/nightside/' },
       { text: '← spartangamestudios.com', link: 'https://spartangamestudios.com' },
@@ -23,7 +23,7 @@ export default defineConfig({
     sidebar: {
       '/boothill/': [
         {
-          text: 'Boothill',
+          text: 'Boothill Survivors',
           items: [
             { text: 'Overview', link: '/boothill/' },
             { text: 'Operators', link: '/boothill/operators' },
