@@ -13,10 +13,16 @@ export const software: Game[] = [
     pitch:
       'VPuppet drives a VRM avatar live from an ordinary webcam: all 52 ARKit face shapes, the body, hands and every finger. Add an iPhone or SlimeVR trackers when you want more. Stream it as a virtual camera or over VMC, or record a take and export it as animation on your own game character.',
     genre: 'VTuber and motion capture app',
-    status: 'in-development',
+    status: 'released',
     visibility: 'public',
     platforms: ['Windows', 'macOS', 'Linux'],
-    stores: [],
+    stores: [
+      {
+        store: 'steam',
+        url: 'https://store.steampowered.com/app/5540350/',
+        label: 'Buy on Steam',
+      },
+    ],
     docsUrl: 'https://vpuppet.spartangamestudios.com',
     keyArt: {
       src: '/software/vpuppet/key-art.jpg',
@@ -29,6 +35,6 @@ export const software: Game[] = [
       'A mocap studio: record takes, bake them, retarget to any humanoid rig and export GLB',
       'A virtual camera for Zoom, Discord and OBS, plus VMC output to other avatar apps',
     ],
-    price: '$19.99 at launch, with a free 100-hour demo',
+    price: '$19.99, with a free 100-hour demo on Steam',
   },
 ];
