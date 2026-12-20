@@ -2,7 +2,7 @@ import { Trans, useTranslation } from 'react-i18next';
 import { Container } from '@/components/Container/Container';
 import { Button } from '@/components/Button/Button';
 import { MeanderRule } from '@/components/MeanderRule/MeanderRule';
-import { listedGames, statusKey, studio, type Game } from '@/data';
+import { listedGames, listedSoftware, statusKey, studio, type Game } from '@/data';
 import { useGameCopy } from '@/i18n/content';
 import { useDocumentMeta } from '@/lib/useDocumentMeta';
 import page from '@/pages/shared/page.module.css';
@@ -47,7 +47,7 @@ export function Press() {
     path: '/press',
   });
 
-  const games = listedGames();
+  const titles = [...listedGames(), ...listedSoftware()];
 
   return (
     <div className={page.page}>
@@ -100,7 +100,7 @@ export function Press() {
             {t('press.titles')}
           </h2>
           <dl className={styles.factSheet}>
-            {games.map((game) => (
+            {titles.map((game) => (
               <TitleEntry key={game.slug} game={game} />
             ))}
           </dl>
