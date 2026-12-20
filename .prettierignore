@@ -6,3 +6,6 @@ public
 
 # VitePress wiki (markdown content + generated stat pages)
 wiki
+
+# Written by the studio publisher (studio-admin), not by hand
+src/content/devlog.json
