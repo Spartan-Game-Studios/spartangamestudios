@@ -1,6 +1,6 @@
-# Boothill Wiki
+# Boothill Survivors Wiki
 
-A community reference for **Boothill** — the operators, the arsenal, and the numbers behind them.
+A community reference for **Boothill Survivors** — the operators, the arsenal, and the numbers behind them.
 
 ## Pages
 

@@ -52,7 +52,7 @@ export const games: Game[] = [
   },
   {
     slug: 'boothill',
-    title: 'Boothill',
+    title: 'Boothill Survivors',
     tagline: 'You dug up the wrong grave, and the whole territory wants you dead.',
     pitch:
       'A lone grave-robber on a cursed frontier, auto-firing six-shooters and salvaged hoodoo at a posse that will not stop coming. Every kill raises your Wanted level, and Wanted is the difficulty — push it for richer loot and deadlier hunters, or lay low and starve your own build. The best run rides the edge of the noose until sundown.',
